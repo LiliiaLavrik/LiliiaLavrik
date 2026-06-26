@@ -1,5 +1,6 @@
 # LiliiaLavrik
 Hi, I'm Liliia 👋
+
 Product Designer with 5+ years of experience designing web and mobile products. Currently transitioning into the Design Engineer role, exploring AI-assisted workflows and building digital experiences with Claude Code and Figma.
 
 💼 Focus: Product Design, UX/UI, Web & Mobile Design, AI-assisted Design
